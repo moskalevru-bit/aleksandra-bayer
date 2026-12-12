@@ -1,0 +1,4 @@
+# Демо-версия: индексация закрыта до запуска. Перед запуском заменить Disallow на Allow.
+User-agent: *
+Disallow: /
+Sitemap: https://moskalevru-bit.github.io/aleksandra-bayer/sitemap.xml

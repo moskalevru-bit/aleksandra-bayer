@@ -1,0 +1,132 @@
+@charset "UTF-8";
+/* ============================================================
+   Дизайн-система: токены (тёплая охристо-оранжевая гамма)
+   ============================================================ */
+
+:root {
+  /* --- Цвета: светлая тема --- */
+  --color-bg:            #fff9f0;
+  --color-surface:       #fdf0dc;
+  --color-surface-2:     #f8e3c4;
+  --color-text:          #2b1a0c;
+  --color-text-muted:    #6b4a2e;
+  --color-text-subtle:   #8a6a4b;
+  --color-border:        #ead3b3;
+  --color-border-strong: #d9bb93;
+  --color-accent:        #a84b0a;
+  --color-accent-hover:  #8f3f07;
+  --color-accent-text:   #fff9f0;
+  --color-focus:         #a84b0a;
+  --color-success:       #2f6b3a;
+  --color-danger:        #a3261b;
+  --color-warm:          #c2410c;
+  --color-warm-soft:     #fbead7;
+  --color-blue-soft:     #fbe8cf;
+
+  /* --- Шрифты --- */
+  --font-body:    "Golos Text", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Unbounded", "Golos Text", system-ui, -apple-system, sans-serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-strong:  600;
+
+  /* --- Шкала размеров --- */
+  --text-caption: clamp(0.75rem, 0.73rem + 0.10vw, 0.875rem);
+  --text-sm:      clamp(0.875rem, 0.85rem + 0.12vw, 0.9375rem);
+  --text-body:    clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+  --text-lead:    clamp(1.125rem, 1.06rem + 0.32vw, 1.3125rem);
+  --text-h3:      clamp(1.1875rem, 1.09rem + 0.49vw, 1.5rem);
+  --text-h2:      clamp(1.4375rem, 1.26rem + 0.89vw, 2rem);
+  --text-h1:      clamp(1.75rem, 1.32rem + 1.9vw, 3.15rem);
+  --text-display: clamp(2rem, 1.35rem + 2.8vw, 3.9rem);
+
+  /* --- Межстрочный --- */
+  --leading-tight:   1.1;
+  --leading-snug:    1.25;
+  --leading-normal:  1.5;
+  --leading-relaxed: 1.65;
+
+  /* --- Трекинг --- */
+  --tracking-display: -0.02em;
+  --tracking-h1:      -0.015em;
+  --tracking-h2:      -0.01em;
+  --tracking-body:    0;
+  --tracking-eyebrow: 0.08em;
+
+  /* --- Отступы --- */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-14: 3.5rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  --space-section: clamp(3rem, 2rem + 4vw, 6rem);
+
+  /* --- Контейнер --- */
+  --container: 1200px;
+  --measure: 65ch;
+  --measure-narrow: 34rem;
+
+  /* --- Радиусы --- */
+  --radius-xs:   4px;
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-pill: 9999px;
+
+  /* --- Тени --- */
+  --shadow-sm: 0 1px 2px rgba(60, 32, 8, 0.06);
+  --shadow-md: 0 8px 24px rgba(60, 32, 8, 0.10);
+  --shadow-lg: 0 20px 48px rgba(60, 32, 8, 0.14);
+
+  /* --- Движение --- */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+  --ease: cubic-bezier(0.2, 0.6, 0.2, 1);
+
+  /* --- Слои --- */
+  --z-base: 0;
+  --z-sticky: 100;
+  --z-overlay: 200;
+  --z-toast: 300;
+
+  /* --- Размеры касания --- */
+  --tap-min: 44px;
+}
+
+/* Тёмная тема: те же роли, другие значения. */
+[data-theme="dark"] {
+  --color-bg:            #1a120a;
+  --color-surface:       #241809;
+  --color-surface-2:     #2f2010;
+  --color-text:          #fdf3e4;
+  --color-text-muted:    #d9c3a6;
+  --color-text-subtle:   #b99d7c;
+  --color-border:        #3d2a14;
+  --color-border-strong: #573c1e;
+  --color-accent:        #f0a35e;
+  --color-accent-hover:  #ffb877;
+  --color-accent-text:   #1a120a;
+  --color-focus:         #ffb877;
+  --color-success:       #7fc99a;
+  --color-danger:        #ff9a8f;
+  --color-warm:          #f0a35e;
+  --color-warm-soft:     #3a2410;
+  --color-blue-soft:     #3a2410;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.6);
+}
